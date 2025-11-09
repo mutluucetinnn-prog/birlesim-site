@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Birleşim Mühendislik</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Birleşim Mühendislik Logo" class="logo">
+        <div class="brand-text">
+          <h1>Birleşim Mühendislik</h1>
+          <p>Perforje • Metal Montaj • Yapı İşleri</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#hizmetler">Hizmetlerimiz</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">Bize Ulaşın</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="anasayfa" class="hero">
+    <img src="assets/hero.png" alt="Hero" class="hero-img">
+    <div class="hero-copy">
+      <h2>Güçlü & Estetik Metal Çözümler</h2>
+      <p>Perforje üretimi, metal montaj ve yapı işleri konusunda anahtar teslim çözümler.</p>
+      <a class="btn" href="#iletisim">Teklif Al</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="hakkimizda" class="section">
+      <h3>Hakkımızda</h3>
+      <p>Birleşim Mühendislik, perforje ve metal montaj alanlarında saha tecrübesi ve teknik bilgi ile hizmet veren bir şahıs firmasıdır. Kalite, zamanında teslim ve müşteri memnuniyeti bizim önceliklerimizdir.</p>
+    </section>
+
+    <section id="hizmetler" class="section services">
+      <h3>Hizmetlerimiz</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Metal Montaj</h4>
+          <p>Saha montajı, ankraj, taşıyıcı sistem uygulamaları ve bakım.</p>
+        </div>
+        <div class="card">
+          <h4>Perforje Üretimi</h4>
+          <p>Özel desen ve ölçülerde perforje imalatı; mimari ve endüstriyel uygulamalar.</p>
+        </div>
+        <div class="card">
+          <h4>Çelik Yapı</h4>
+          <p>Çelik konstrüksiyon çözümleri ve proje bazlı destek.</p>
+        </div>
+        <div class="card">
+          <h4>Yapı Destek</h4>
+          <p>Mühendislik desteği ve uygulama koordinasyonu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projeler" class="section">
+      <h3>Projeler</h3>
+      <div class="gallery">
+        <div class="thumb">Proje Görseli 1</div>
+        <div class="thumb">Proje Görseli 2</div>
+        <div class="thumb">Proje Görseli 3</div>
+      </div>
+    </section>
+
+    <section id="iletisim" class="section contact">
+      <h3>Bize Ulaşın</h3>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Adres:</strong> Darıca / Kocaeli</p>
+          <p><strong>Telefon:</strong> 0551 396 69 21 — 0535 785 38 68</p>
+          <p><strong>Email:</strong> <a href="mailto:mutlu.cetinn@hotmail.com">mutlu.cetinn@hotmail.com</a></p>
+        </div>
+        <div>
+          <form id="contactForm" action="https://formspree.io/f/mvondqeg" method="POST">
+            <!-- Note: Replace the action URL with your own Formspree endpoint or configure Netlify Forms if you want messages to go to your email -->
+            <label>Adınız</label>
+            <input type="text" name="name" required>
+            <label>Email veya Telefon</label>
+            <input type="text" name="contact" required>
+            <label>Mesajınız</label>
+            <textarea name="message" rows="5" required></textarea>
+            <input type="hidden" name="_subject" value="Yeni iletişim talebi - Birleşim Mühendislik">
+            <button type="submit" class="btn">Gönder</button>
+          </form>
+          <p class="note">Form gönderildiğinde size e-posta gelmesi için README'deki Form bölümünü takip edin.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Birleşim Mühendislik — Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
